@@ -1,0 +1,1 @@
+{ programs.delta.enableGitIntegration = true; }

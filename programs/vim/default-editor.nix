@@ -1,0 +1,1 @@
+{ programs.vim.defaultEditor = true; }
